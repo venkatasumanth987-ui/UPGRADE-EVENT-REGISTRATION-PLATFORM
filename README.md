@@ -4,8 +4,6 @@
 
 **A student events and opportunities platform by TECHLURA.**
 
-![Status](https://img.shields.io/badge/Status-MVP%20in%20Development-gold)
-![Language](https://img.shields.io/badge/Language-TypeScript-3178C6)
 
 [![Explore UPGRADE](https://img.shields.io/badge/🚀_EXPLORE_UPGRADE-LIVE_DEMO-gold?style=for-the-badge)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
 
