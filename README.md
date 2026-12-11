@@ -6,11 +6,10 @@
 
 ![Status](https://img.shields.io/badge/Status-MVP%20in%20Development-gold)
 ![Language](https://img.shields.io/badge/Language-TypeScript-3178C6)
-![Workspace](https://img.shields.io/badge/Workspace-pnpm-F69220)
-
-> Less scrolling, more doing.
 
 [![Explore UPGRADE](https://img.shields.io/badge/🚀_EXPLORE_UPGRADE-LIVE_DEMO-gold?style=for-the-badge)](https://6b1b8aa7d7610c159d5dcf65--upgrade-event-upgrade-events.netlify.app/)
+
+> Less scrolling, more doing.
 
 UPGRADE is a student-centric platform designed to bring educational, technical, professional and extracurricular opportunities into one organized ecosystem. It connects students with events published by colleges, universities, companies and authorized organizers, and helps them discover, plan, collaborate and participate without relying on scattered announcements.
 
