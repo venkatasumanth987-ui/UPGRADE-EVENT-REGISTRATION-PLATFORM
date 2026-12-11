@@ -1,4 +1,4 @@
-# UPGRADE 🚀
+# UPGRADE EVENT REGISTRATION PLATFORM  🚀
 
 ### Discover opportunities. Build connections. Turn participation into progress.
 
