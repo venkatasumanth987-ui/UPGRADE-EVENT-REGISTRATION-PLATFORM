@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "UPGRADE Events"
+description = "A premium student-focused platform for discovering, personalizing, and saving technical events across India."
+version = "1.0.0"
+id = "artifacts/upgrade-events"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20424
+
+[services.development]
+run = "pnpm --filter @workspace/upgrade-events run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/upgrade-events", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/upgrade-events/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20424"
+BASE_PATH = "/"

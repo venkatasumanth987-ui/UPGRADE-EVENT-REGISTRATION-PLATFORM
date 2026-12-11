@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../movies/EduPro/.venv"
+		},
+		{
+			"path": "../../../../../movies/EduPro/data"
+		},
+		{
+			"path": "../../../../../movies/EduPro/models"
+		},
+		{
+			"path": "../../../../../movies/EduPro/notebooks"
+		},
+		{
+			"path": "../../../../../movies/EduPro/reports"
+		},
+		{
+			"path": "../../../../../movies/EduPro/src"
+		}
+	]
+}

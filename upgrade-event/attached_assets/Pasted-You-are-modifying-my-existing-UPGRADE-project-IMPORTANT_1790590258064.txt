@@ -1,0 +1,882 @@
+You are modifying my existing UPGRADE project.
+
+IMPORTANT:
+DO NOT rebuild the project from scratch.
+DO NOT replace the existing architecture unnecessarily.
+Preserve existing working routes, components, event data, login, onboarding and functionality wherever possible.
+
+UPGRADE is a student technical-opportunity discovery platform.
+
+GOAL:
+Build the UPGRADE MVP with ALL core product ideas below.
+This is a working MVP, not a production-scale application.
+Every core feature must have a functional UI flow using realistic mock/local data where backend functionality is not yet available.
+
+==================================================
+1. PRODUCT PRINCIPLE
+==================================================
+
+UPGRADE is NOT a social media app.
+
+Its primary purpose is:
+
+Discover opportunities
+→ understand opportunities
+→ save/apply
+→ track applications/results
+→ organize opportunities
+→ find relevant people
+→ connect
+→ build teams
+→ participate
+→ record achievements
+
+Keep the interface extremely simple.
+Avoid unnecessary features such as likes, followers, following, public feeds, reposts, etc.
+
+Every feature should have a clear purpose.
+
+==================================================
+2. VISUAL IDENTITY
+==================================================
+
+Modern, premium, minimal technology aesthetic.
+
+Use:
+- warm/light neutral background
+- black/obsidian
+- white
+- muted gold as the main accent
+- very limited secondary accent
+
+Add the current UPGRADE rocket logo as the temporary MVP logo.
+
+IMPORTANT:
+The logo can be replaced later without redesigning the whole application.
+
+Support:
+- Light theme
+- Dark theme
+
+Add a small Settings ⚙️ icon in a corner.
+Do NOT create a large Settings page in the main navigation.
+
+Theme options:
+- Light
+- Dark
+- System
+
+==================================================
+3. MAIN WEBSITE NAVIGATION
+==================================================
+
+Keep the main navigation extremely simple:
+
+For You
+Explore
+Calendar
+Schedule
+Ask UPGRADE
+
+Do NOT add unnecessary navigation items.
+
+==================================================
+4. BEFORE LOGIN
+==================================================
+
+Users should be able to discover useful opportunities BEFORE logging in.
+
+Do not force login immediately.
+
+Show:
+- featured opportunities
+- upcoming opportunities
+- categories/domains
+- search
+- filters
+- calendar access
+- event cards
+
+The page should have LESS scrolling and MORE doing.
+
+Users should be able to view event details before login.
+
+Login should be required when the user wants to:
+- save
+- apply
+- connect
+- message
+- create/join teams
+- personalize their experience
+
+==================================================
+5. EXPLORE
+==================================================
+
+Explore is the main discovery area.
+
+Inside Explore provide:
+
+Opportunities
+Domains
+Find
+
+Do not create separate top-level navigation items for all of these.
+
+--------------------------------------------------
+OPPORTUNITIES
+--------------------------------------------------
+
+Show event cards with:
+
+- event name
+- organizer/company
+- event type
+- date
+- location
+- online/offline
+- domain
+- eligibility
+- fee/free
+- deadline
+- short description
+- source/registration information
+- verification/source indicator where applicable
+
+Event types may include:
+- Hackathon
+- Workshop
+- Competition
+- Conference
+- Challenge
+- Tech Talk
+- Other technical opportunities
+
+--------------------------------------------------
+DOMAINS
+--------------------------------------------------
+
+Allow users to browse opportunities by domain, for example:
+
+AI / ML
+Web Development
+App Development
+Cloud
+Cybersecurity
+Data Science
+Programming
+Blockchain
+UI/UX
+IoT
+Robotics
+etc.
+
+--------------------------------------------------
+FIND
+--------------------------------------------------
+
+Find should allow users to search opportunities using filters such as:
+
+- keyword
+- domain
+- event type
+- date
+- location
+- online/offline
+- company/organizer
+- free/paid
+- eligibility
+
+Keep the UI simple.
+
+==================================================
+6. EVENT DETAILS
+==================================================
+
+Every event should have a proper detail page.
+
+Include:
+
+- title
+- organizer
+- date/time
+- deadline
+- location
+- online/offline
+- eligibility
+- description
+- skills/domains
+- prizes if available
+- team size if applicable
+- registration/application link
+- source
+- Save button
+- Apply button
+
+After applying, show application status.
+
+==================================================
+7. APPLICATION JOURNEY
+==================================================
+
+Track each user's event journey.
+
+Possible statuses:
+
+Saved
+Applied
+In Progress
+Awaiting Result
+Selected
+Not Selected
+Completed
+
+Do NOT invent a Selected/Not Selected result.
+
+If no official result exists, show:
+Awaiting Result
+
+The user should be able to see their opportunity history inside UPGRADE ID / activity.
+
+Example:
+
+Applied: 12
+Selected: 4
+Not Selected: 5
+In Progress: 3
+
+==================================================
+8. CALENDAR
+==================================================
+
+IMPORTANT:
+Calendar and Schedule are DIFFERENT.
+
+CALENDAR = ALL EVENTS AVAILABLE ON UPGRADE.
+
+Every event in the UPGRADE event database should appear on the Calendar.
+
+Show:
+- monthly calendar
+- event indicators on dates
+- number of events per date
+- click a date to see all events that day
+- filters by event type/domain/location/online-offline
+
+Example:
+
+September 18
+6 opportunities
+
+September 19
+11 opportunities
+
+The Calendar represents:
+
+"What is happening?"
+
+==================================================
+9. SCHEDULE
+==================================================
+
+Schedule = ONLY EVENTS RELEVANT TO THAT USER.
+
+Show events that the user:
+- saved
+- applied to
+- marked/interested in
+- selected for
+- needs to attend
+- is participating in
+
+Example:
+
+Sep 18
+AI Hackathon — Applied
+
+Sep 21
+Web Workshop — Saved
+
+Sep 25
+Microsoft Challenge — Selected
+
+Schedule represents:
+
+"What do I care about / need to track?"
+
+Keep Calendar and Schedule visually and functionally distinct.
+
+==================================================
+10. ASK UPGRADE — AI EVENT CHATBOT
+==================================================
+
+Create an AI-style event discovery assistant called:
+
+ASK UPGRADE
+
+It should NOT behave like a generic chatbot.
+
+Its purpose is to understand natural-language event requests and return matching events from the application's event data.
+
+Examples:
+
+"Show me AI hackathons in Chennai this week"
+
+"Next week Microsoft events"
+
+"Free web development workshops this month"
+
+"Online hackathons for 2nd year CSE students"
+
+"Events in Bangalore after October 10"
+
+Extract/filter:
+- date/week/month
+- location
+- domain
+- event type
+- organizer/company
+- online/offline
+- eligibility
+- fee
+
+Return a clean event list with:
+- event name
+- date
+- location
+- organizer
+- relevant information
+- View Event button
+
+The user should also be able to continue the conversation:
+
+"Only Microsoft events"
+
+"Remove online events"
+
+"Only free ones"
+
+"Show Chennai only"
+
+IMPORTANT:
+Never fabricate events.
+The chatbot must use available event data.
+
+If real AI/API integration is not yet configured, create the full UI and a rule-based/mock implementation using the existing event dataset so the complete flow works.
+
+==================================================
+11. UPGRADE ID
+==================================================
+
+Each logged-in student gets a unique username.
+
+Example:
+
+@username
+
+UPGRADE ID should contain:
+
+- username
+- skills
+- achievements
+- opportunity history
+- Network count
+
+Do NOT turn this into a social-media profile.
+
+No:
+- followers
+- following
+- likes
+- reposts
+- public social feed
+
+--------------------------------------------------
+SKILLS
+--------------------------------------------------
+
+Students can add skills such as:
+
+Python
+Java
+AI/ML
+React
+UI/UX
+Cloud
+etc.
+
+--------------------------------------------------
+ACHIEVEMENTS
+--------------------------------------------------
+
+Show achievements such as:
+
+Hackathon Winner
+Finalist
+Workshop participation
+Competition results
+Certifications/other relevant achievements
+
+--------------------------------------------------
+OPPORTUNITY HISTORY
+--------------------------------------------------
+
+Show:
+
+Saved
+Applied
+In Progress
+Selected
+Not Selected
+Completed
+
+Use clear counts and recent activity.
+
+==================================================
+12. NETWORKING
+==================================================
+
+Networking is opportunity-focused, NOT social media.
+
+Only THREE networking actions should be prominent:
+
+Find
+Requests
+Messages
+
+--------------------------------------------------
+FIND PEOPLE
+--------------------------------------------------
+
+Search students by ONLY:
+
+1. Username
+2. Skill
+3. Achievement
+
+Example:
+
+Search:
+Python
+
+Result:
+
+@rahul_ml
+Python • Machine Learning • TensorFlow
+
+Achievements:
+2 Hackathons
+
+[View Profile]
+[Connect]
+
+--------------------------------------------------
+PUBLIC PROFILE
+--------------------------------------------------
+
+When viewing another student's profile, show ONLY:
+
+- username
+- skills
+- achievements
+
+Do not expose:
+- phone
+- email
+- private personal details
+- unnecessary information
+
+--------------------------------------------------
+CONNECT REQUEST
+--------------------------------------------------
+
+User clicks Connect.
+
+Send a connection request.
+
+Receiver sees it in:
+
+Requests
+
+Options:
+Accept
+Decline
+
+--------------------------------------------------
+MESSAGES
+--------------------------------------------------
+
+Only after a connection request is accepted should users be able to message each other.
+
+Messages UI should be simple.
+
+Example:
+
+@rahul_ml
+
+"Hey, are you joining this hackathon?"
+
+"Would you like to join our team?"
+
+==================================================
+13. NETWORK
+==================================================
+
+Do NOT use:
+
+Followers
+Following
+
+Use:
+
+Network
+
+Example:
+
+Network: 24
+
+This represents people the student has connected with through UPGRADE.
+
+==================================================
+14. TEAM FINDING
+==================================================
+
+Team finding is one of UPGRADE's important features.
+
+Inside an eligible event:
+
+Find Team
+
+Users can discover potential teammates based on skills.
+
+Example:
+
+AI Hackathon
+
+Looking for:
+- Python
+- ML
+- UI/UX
+- Backend
+
+Show matching students.
+
+Flow:
+
+Find teammate
+→ View profile
+→ Connect
+→ Request accepted
+→ Message
+→ Invite to Team
+→ Accept
+→ Team formed
+
+Keep this flow simple.
+
+==================================================
+15. MY TEAMS
+==================================================
+
+Provide a simple area for teams the user belongs to.
+
+Show:
+
+- event name
+- team name
+- team members
+- current member count
+- required/open skill
+- basic team status
+
+Do NOT build a complex collaboration platform.
+
+==================================================
+16. FOR YOU
+==================================================
+
+For You is the personalized homepage AFTER login.
+
+Use onboarding information such as:
+
+- degree/department
+- year
+- location
+- interests/domains
+- online/offline preference
+
+Show relevant:
+
+- opportunities
+- upcoming deadlines
+- saved events
+- applications
+- selected events
+- recommended opportunities
+
+Keep personalization understandable.
+
+==================================================
+17. ONBOARDING
+==================================================
+
+Keep onboarding short.
+
+Ask only useful information:
+
+- degree/department
+- year
+- location
+- domains/interests
+- online/offline preference
+
+Do not create a long questionnaire.
+
+==================================================
+18. SAVED EVENTS
+==================================================
+
+Users can save opportunities.
+
+Saved events should appear in:
+- Schedule
+- UPGRADE ID activity/history
+
+==================================================
+19. APPLICATION TRACKING
+==================================================
+
+Users can see all applications.
+
+Example:
+
+My Applications
+
+AI Hackathon
+Applied — Sep 20
+Status: Awaiting Result
+
+XYZ Challenge
+Applied — Sep 15
+Status: Selected
+
+ABC Hackathon
+Applied — Sep 10
+Status: Not Selected
+
+==================================================
+20. RESPONSIVE WEBSITE
+==================================================
+
+This is a WEBSITE-FIRST MVP.
+
+Do NOT build a native mobile app.
+
+The website must still be responsive for:
+- desktop
+- tablet
+- mobile browsers
+
+Do not make the mobile UI look like a fake native app.
+
+Keep the same website experience adapted to screen size.
+
+==================================================
+21. DATA
+==================================================
+
+Use realistic event mock data if a backend/event database is not available.
+
+Create enough varied sample events to demonstrate:
+
+- multiple dates
+- multiple domains
+- multiple locations
+- multiple organizers
+- online/offline
+- hackathons
+- workshops
+- competitions
+- company events
+- different deadlines
+- different eligibility
+- different statuses
+
+The same event dataset should power:
+
+Explore
+Find
+Calendar
+Schedule
+Ask UPGRADE
+
+Do NOT create separate fake datasets for each feature.
+
+==================================================
+22. AUTHENTICATION
+==================================================
+
+Preserve the existing login/signup system if it already works.
+
+If not fully implemented, create a simple functional mock authentication flow.
+
+User state should control:
+
+Logged out:
+- browse events
+- view event details
+
+Logged in:
+- save
+- apply
+- schedule
+- UPGRADE ID
+- networking
+- messaging
+- teams
+- personalized For You
+
+==================================================
+23. UI/UX PRINCIPLE
+==================================================
+
+The biggest rule:
+
+DO NOT CONFUSE THE USER.
+
+Use short, meaningful labels.
+
+Main:
+For You
+Explore
+Calendar
+Schedule
+Ask UPGRADE
+
+Networking:
+Find
+Requests
+Messages
+Network
+
+Profile:
+UPGRADE ID
+Skills
+Achievements
+
+Event:
+Save
+Apply
+Status
+Find Team
+
+Avoid unnecessary menus.
+
+Use consistent buttons, spacing, typography and cards.
+
+==================================================
+24. DO NOT IMPLEMENT NOW
+==================================================
+
+Do NOT spend MVP time on:
+
+- native Android/iOS app
+- complex organizer verification system
+- advanced fake-event detection
+- large-scale web crawling agents
+- college partnerships
+- Google Calendar integration
+- push notification infrastructure
+- full social-media feed
+- followers/following
+- likes/reposts
+- complex admin ecosystem
+- advanced production analytics
+
+These can be added later.
+
+==================================================
+25. MOST IMPORTANT USER JOURNEY
+==================================================
+
+The final MVP should make this journey possible:
+
+Student opens UPGRADE
+↓
+Discovers opportunities
+↓
+Searches/filters or asks Ask UPGRADE
+↓
+Opens event
+↓
+Saves or applies
+↓
+Event appears in Schedule
+↓
+Application status can be tracked
+↓
+Student can find teammates
+↓
+Searches by username/skill/achievement
+↓
+Sends connection request
+↓
+Request accepted
+↓
+Messages
+↓
+Invites them to team
+↓
+Team is formed
+↓
+Student participates
+↓
+Result/achievement is recorded in UPGRADE ID
+
+==================================================
+26. DEVELOPMENT PRIORITY
+==================================================
+
+This is a time-constrained MVP.
+
+Prioritize:
+1. Working core flows
+2. Clean UI
+3. Consistent data
+4. Responsive website
+5. Feature completeness
+
+Do not spend excessive time on animations.
+
+Small, polished interactions are enough.
+
+==================================================
+27. FINAL REQUIREMENT
+==================================================
+
+Before finishing:
+
+- test every navigation item
+- test every major button
+- test logged-out flow
+- test logged-in flow
+- test Save
+- test Apply
+- test status updates
+- test Calendar
+- test Schedule
+- test Ask UPGRADE
+- test Find
+- test Requests
+- test Messages
+- test Network
+- test Find Team
+- test UPGRADE ID
+- test Light/Dark theme
+- test mobile responsiveness
+
+Do not remove working features from the current project.
+
+Do not rebuild unnecessarily.
+
+Modify and extend the existing UPGRADE project into this complete MVP.
