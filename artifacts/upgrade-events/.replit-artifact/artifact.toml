@@ -17,7 +17,7 @@ run = "pnpm --filter @workspace/upgrade-events run dev"
 [services.production]
 build = [ "pnpm", "--filter", "@workspace/upgrade-events", "run", "build" ]
 serve = "static"
-publicDir = "artifacts/upgrade-events/dist/public"
+publicDir = "artifacts/upgrade-events/dist"
 
 [[services.production.rewrites]]
 from = "/*"
